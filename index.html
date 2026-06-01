@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>gabbyonlyfans.com</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0f0f0f;
+    color:white;
+}
+.header{
+    background:#111;
+    padding:18px;
+    text-align:center;
+    font-weight:bold;
+    font-size:24px;
+}
+.profile{
+    text-align:center;
+    padding:40px 20px;
+}
+.avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    background:#333;
+    margin:auto;
+}
+.name{
+    margin-top:15px;
+    font-size:28px;
+    font-weight:bold;
+}
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:20px;
+}
+.card{
+    background:#1b1b1b;
+    padding:15px;
+    border-radius:12px;
+    width:100px;
+}
+.button{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 24px;
+    border-radius:999px;
+    background:#00aff0;
+    color:white;
+    font-weight:bold;
+}
+.loading{
+    margin-top:25px;
+    color:#bbb;
+}
+#gotchu{
+    display:none;
+    text-align:center;
+    padding:100px 20px;
+}
+#gotchu h1{
+    font-size:70px;
+}
+#gotchu p{
+    font-size:24px;
+}
+</style>
+</head>
+<body>
+<div id="fakepage">
+<div class="header">
+gabbyonlyfans.com
+</div>
+<div class="profile">
+<div class="avatar"></div>
+<div class="name">Gabby ⭐</div>
+<p>Exclusive content loading...</p>
+<div class="stats">
+<div class="card">
+<strong>14.2K</strong><br>Fans
+</div>
+<div class="card">
+<strong>892</strong><br>Posts
+</div>
+<div class="card">
+<strong>4.9★</strong><br>Rating
+</div>
+</div>
+<div class="button">
+Unlock Profile
+</div>
+<div class="loading">
+Verifying age... Please wait...
+</div>
+</div>
+</div>
+<div id="gotchu">
+<h1>GOTCHU 😂</h1>
+<p>You actually clicked that?</p>
+<p>There was never a profile.</p>
+<p>😭😭😭</p>
+</div>
+<script>
+setTimeout(function(){
+document.getElementById("fakepage").style.display="none";
+document.getElementById("gotchu").style.display="block";
+},3000);
+</script>
+</body>
+</html>
